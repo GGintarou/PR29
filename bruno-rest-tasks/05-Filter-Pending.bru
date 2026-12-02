@@ -1,0 +1,19 @@
+meta {
+  name: 05. Filter Pending Tasks done=0 (200)
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseUrl}}/api/tasks?done=0
+  body: none
+  auth: none
+}
+
+params:query {
+  done: 0
+}
+
+headers {
+  Accept: application/json
+}

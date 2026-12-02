@@ -1,0 +1,22 @@
+meta {
+  name: 04. Update Task Done (200)
+  type: http
+  seq: 4
+}
+
+patch {
+  url: {{baseUrl}}/api/tasks/{{taskId}}
+  body: json
+  auth: none
+}
+
+headers {
+  Accept: application/json
+  Content-Type: application/json
+}
+
+body:json {
+  {
+    "done": true
+  }
+}

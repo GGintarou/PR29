@@ -1,0 +1,15 @@
+meta {
+  name: 10. Show Deleted Task (404)
+  type: http
+  seq: 10
+}
+
+get {
+  url: {{baseUrl}}/api/tasks/{{taskId}}
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/json
+}

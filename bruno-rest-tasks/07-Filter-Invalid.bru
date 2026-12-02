@@ -1,0 +1,19 @@
+meta {
+  name: 07. Filter Invalid done=2 (422)
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{baseUrl}}/api/tasks?done=2
+  body: none
+  auth: none
+}
+
+params:query {
+  done: 2
+}
+
+headers {
+  Accept: application/json
+}

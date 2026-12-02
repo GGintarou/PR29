@@ -1,0 +1,19 @@
+meta {
+  name: 06. Filter Done Tasks done=1 (200)
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseUrl}}/api/tasks?done=1
+  body: none
+  auth: none
+}
+
+params:query {
+  done: 1
+}
+
+headers {
+  Accept: application/json
+}
